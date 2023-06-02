@@ -1,8 +1,6 @@
-## Installation and Usage
-
 Ensure that [Fabric Loader](https://fabricmc.net/use/installer/) and [Fabric API](https://modrinth.com/mod/fabric-api) are both installed correctly.
 
-Download the mod from the `Versions` tab found above.
+Download the mod from [Modrinth](https://modrinth.com/mod/virtual-additions/versions "Virtual Additions on Modrinth").
 
 Then place the downloaded file into your `.minecraft/mods` folder.
 
