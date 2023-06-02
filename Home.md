@@ -2,7 +2,7 @@ Welcome to the Virtual Additions **(VERY WIP)** wiki!
 
 Here will _eventually_ be found a description of all the content available in the mod.
 
-# Installation and Usage
+## Installation and Usage
 
 Ensure that [Fabric Loader](https://fabricmc.net/use/installer/) and [Fabric API](https://modrinth.com/mod/fabric-api) are both installed correctly.
 
