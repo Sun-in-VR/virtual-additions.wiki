@@ -1,1 +1,1 @@
-Test
+Downloads available at [Modrinth](https://modrinth.com/mod/virtual-additions/versions "Virtual Additions on Modrinth")
